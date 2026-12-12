@@ -32,23 +32,68 @@ footer{color:#bdb4d6;font-size:.92rem;border-top:1px solid #3b3358;margin-top:40
 .sticky .p{font-weight:800;font-size:1.15rem}.sticky small{display:block;color:#bdb4d6;font-weight:400;font-size:.78rem}
 .sticky a{background:#c6f16d;color:#1a2405;padding:11px 16px;border-radius:11px;font-weight:800;text-decoration:none;white-space:nowrap}
 @media(max-width:560px){.biz{padding:26px 18px}.grid,.tiles{padding-left:14px;padding-right:14px}}
+
+/* --- Maqueta enriquecida --- */
+.mk{--a:#b45309;--b:#1c1917;--c:#fff7ed;background:#fff;color:#222}
+.mk-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 22px;background:var(--b);color:#fff;flex-wrap:wrap}
+.mk-nav b{font-size:1.05rem;letter-spacing:.02em}.mk-nav nav{display:flex;gap:16px;font-size:.88rem;opacity:.92;flex-wrap:wrap}
+.mk-nav .cta{background:var(--a);color:#fff;padding:8px 14px;border-radius:999px;font-weight:700;text-decoration:none}
+.mk-hero{position:relative;padding:52px 26px 44px;color:#fff;overflow:hidden;background:linear-gradient(120deg,var(--b) 30%,var(--a) 130%)}
+.mk-hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 15%,rgba(255,255,255,.28),transparent 34%),radial-gradient(circle at 70% 90%,rgba(0,0,0,.35),transparent 45%)}
+.mk-hero>*{position:relative}.mk-kicker{text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;font-weight:800;opacity:.9}
+.mk-hero h3{font-size:clamp(2rem,5.5vw,3.4rem);line-height:1.05;margin:.15em 0}.mk-hero p{max-width:34em}
+.mk-badge{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:4px 12px;border-radius:999px;font-size:.9rem}
+.mk-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.mk-btn{background:var(--a);color:#fff!important;padding:13px 20px;border-radius:12px;font-weight:800;text-decoration:none}
+.mk-btn.ghost{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.5)}
+.mk-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));background:var(--c);border-bottom:1px solid #eee}
+.mk-stats div{padding:16px;text-align:center}.mk-stats b{display:block;font-size:1.35rem;color:var(--a)}.mk-stats span{font-size:.82rem;color:#555}
+.mk-sec{padding:30px 26px}.mk-sec.alt{background:var(--c)}
+.mk-sec h4{font-size:1.55rem;margin:0 0 4px;color:var(--b)}.mk-sub{color:#666;margin:0 0 18px}
+.mk-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:6px 34px}
+.mk-item{display:flex;justify-content:space-between;gap:14px;padding:11px 2px;border-bottom:1px dotted #cbb}
+.mk-item b{display:block}.mk-item small{color:#666}.mk-price{font-weight:800;color:var(--a);white-space:nowrap;font-size:1.05rem}
+.mk-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.mk-card{background:#fff;border:1px solid #eee;border-top:4px solid var(--a);border-radius:14px;padding:18px;box-shadow:0 6px 18px rgba(0,0,0,.05)}
+.mk-card h5{margin:.2em 0;font-size:1.05rem}.mk-card .mk-price{font-size:1.3rem}
+.mk-gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.mk-tile{height:130px;border-radius:14px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;font-weight:700;background:linear-gradient(150deg,var(--a),var(--b));position:relative;overflow:hidden}
+.mk-tile:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 10%,rgba(255,255,255,.35),transparent 40%)}
+.mk-tile span{position:relative}.mk-tile small{position:relative;font-weight:400;opacity:.85}
+.mk-rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.mk-rev blockquote{margin:0;background:#fff;border:1px solid #eee;border-radius:14px;padding:16px}
+.mk-rev .stars{color:#f59e0b;letter-spacing:2px}.mk-rev footer{border:0;margin:8px 0 0;padding:0;color:#666;font-size:.88rem}
+.mk-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.mk-book{background:var(--b);color:#fff;border-radius:16px;padding:22px}
+.mk-book h4{color:#fff}.mk-chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.mk-chips span{border:1px solid rgba(255,255,255,.45);padding:7px 12px;border-radius:999px;font-size:.9rem}
+.mk-chips span.on{background:var(--a);border-color:var(--a);font-weight:700}
+.mk table{width:100%;border-collapse:collapse}.mk td{padding:7px 4px;border-bottom:1px solid #eee}.mk td:last-child{text-align:right;font-weight:600}
+.mk details{border:1px solid #eee;border-radius:12px;padding:13px 16px;margin:10px 0;background:#fff}
+.mk summary{font-weight:700;cursor:pointer}.mk details p{color:#555;margin:.6em 0 0}
+.mk-foot{background:var(--b);color:#ddd;padding:24px 26px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.mk-foot a{color:#fff;font-weight:700}.mk-ex{font-size:.8rem;color:#888}
+@media(max-width:560px){.mk-sec{padding:24px 16px}.mk-hero{padding:38px 18px 32px}.mk-nav{padding:12px 16px}}
 </style></head><body><div class="wrap">
 <header><div class="logo"><b>P.</b> Pragmatic AI</div><div class="tagline">Webs modernas para negocios locales</div></header>
 <p class="lead">Somos <strong>Pragmatic AI</strong>, programadores emprendedores con años de experiencia en el sector tecnológico: desarrollo de software, automatización de procesos y soluciones con inteligencia artificial. Ahora ponemos esa experiencia al servicio de los negocios de nuestra zona, con webs modernas, precios claros y sin complicaciones.</p>
 <h1>Así podría verse la web de <span class="accent">El Corralico de Tana</span></h1>
 <p class="lead">Hemos preparado esta vista previa expresamente para vuestro negocio. Sin compromiso y sin llamadas: miradla tranquilamente y, si os encaja, contratadla online al final de esta página.</p>
 <section class="mock" aria-label="Maqueta de la web">
-<div class="mock-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span> www.el-corralico-de-tana.es</div>
-<div class="biz" style="background:linear-gradient(135deg,#3b0764,#a21caf)">
-<span class="rate">★ 4,3 en Google</span>
-<h3>El Corralico de Tana</h3>
-<p><strong>Carta, horarios y reservas en un solo sitio</strong></p><p>Todo lo que tus clientes buscan en Google, sin depender solo de Facebook: carta, horarios y reserva.</p>
-<p>C. Cruz de los Caminos, 2 · El Esparragal (Murcia) · 868 08 09 98</p>
-<a class="btn btn-biz" style="background:#e879f9" href="tel:+34868080998">Reservar mesa</a>
-</div>
-<div class="grid"><div class="card"><h4>Carta</h4><p>Platos y tapas de la casa.</p></div><div class="card"><h4>Horarios</h4><p>Siempre actualizados.</p></div><div class="card"><h4>Reservas</h4><p>Reserva mesa sin llamar.</p></div><div class="card"><h4>Cómo llegar</h4><p>Dirección y mapa en un clic.</p></div></div>
-<div class="tiles"><div class="tile" style="background:linear-gradient(135deg,#a21caf,#3b0764)">Carta · foto de muestra</div><div class="tile" style="background:linear-gradient(135deg,#a21caf,#3b0764)">Horarios · foto de muestra</div><div class="tile" style="background:linear-gradient(135deg,#a21caf,#3b0764)">Reservas · foto de muestra</div><div class="tile" style="background:linear-gradient(135deg,#a21caf,#3b0764)">Cómo llegar · foto de muestra</div></div>
-</section>
+<div class="mock-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span> www.elcorralicodetana.es</div>
+<div class="mk" style="--a:#a21caf;--b:#3b0764;--c:#fdf4ff">
+<div class="mk-nav"><b>El Corralico de Tana</b><nav><span>Tapas</span><span>Carta</span><span>Terraza</span><span>Opiniones</span><span>Contacto</span></nav><a class="cta" href="tel:+34868080998">Llamar</a></div>
+<div class="mk-hero"><span class="mk-badge">★ 4,3 en Google</span><p class="mk-kicker">Bar restaurante · Cruz de los Caminos</p><h3>El corralico donde pasa todo.</h3><p>Tapas, raciones y buen ambiente en la Cruz de los Caminos. Tu web propia, sin depender solo de Facebook: carta, horarios y reservas siempre a mano para tus clientes.</p><div class="mk-btns"><a class="mk-btn " href="tel:+34868080998">Llamar para reservar</a><a class="mk-btn ghost" href="#">Ver tapas y raciones</a></div></div>
+<div class="mk-stats"><div><b>4,3★</b><span>valoración en Google</span></div><div><b>Terraza</b><span>para el buen tiempo</span></div><div><b>Tapas y raciones</b><span>para compartir</span></div><div><b>868 08 09 98</b><span>reservas por teléfono</span></div></div>
+<div class="mk-sec"><h4>Tapas y raciones para compartir</h4><p class="mk-sub">Precios de ejemplo: en la web final pondríamos vuestra carta real, y quien os busque en Google os encontraría a vosotros, no solo vuestro Facebook.</p><div class="mk-cards"><div class="mk-card"><span class="mk-price">3,50 €</span><h5>Marinera murciana</h5><p>Rosquilla, ensaladilla y anchoa</p></div><div class="mk-card"><span class="mk-price">6 €</span><h5>Patatas bravas</h5><p>Con nuestra salsa de la casa</p></div><div class="mk-card"><span class="mk-price">9 €</span><h5>Calamares a la romana</h5><p>Crujientes, con alioli</p></div><div class="mk-card"><span class="mk-price">14 €</span><h5>Tabla de ibéricos</h5><p>Jamón, queso curado y lomo</p></div><div class="mk-card"><span class="mk-price">9,50 €</span><h5>Huevos rotos con jamón</h5><p>Para mojar pan sin vergüenza</p></div><div class="mk-card"><span class="mk-price">4,50 €</span><h5>Tarta de la abuela</h5><p>Chocolate y galleta, como siempre</p></div></div></div>
+<div class="mk-sec alt"><div class="mk-book"><h4>Reserva tu mesa o tu celebración</h4><p>Cumpleaños, comidas de amigos o la cena de la peña: llámanos y te preparamos la mesa en la terraza o dentro.</p><div class="mk-chips"><span class="on">Mesa 2-4</span><span class="">Grupo</span><span class="">Celebración</span><span>Hoy 21:00</span><span>Mañana 14:00</span><span>Sábado 21:30</span><span>Domingo 13:30</span></div><a class="mk-btn" href="tel:+34868080998">Llamar al 868 08 09 98</a></div></div>
+<div class="mk-sec"><h4>Galería</h4><p class="mk-sub">Aquí irían vuestras fotos reales: el local, vuestro trabajo y vuestros platos o cortes.</p><div class="mk-gal"><div class="mk-tile" style="background:linear-gradient(150deg,#a21caf,#3b0764)"><span>La terraza</span><small>foto de muestra</small></div><div class="mk-tile" style="background:linear-gradient(150deg,#c026d3,#701a75)"><span>Marineras</span><small>foto de muestra</small></div><div class="mk-tile" style="background:linear-gradient(150deg,#86198f,#4a044e)"><span>Raciones para compartir</span><small>foto de muestra</small></div><div class="mk-tile" style="background:linear-gradient(150deg,#701a75,#3b0764)"><span>El ambiente</span><small>foto de muestra</small></div></div></div>
+<div class="mk-sec alt"><h4>Lo que dicen los clientes</h4><p class="mk-sub">Vuestra valoración de Google, bien visible, para que quien os descubra confíe a la primera.</p><div class="mk-rev"><blockquote><div class="stars">★★★★★</div><p>“La terraza es nuestro sitio los viernes. Buenas tapas y mejor ambiente.”</p><footer>Peña de amigos · reseña de ejemplo</footer></blockquote><blockquote><div class="stars">★★★★★</div><p>“Marineras como Dios manda y precios de barrio. Repetimos siempre.”</p><footer>Vecinos de El Esparragal · reseña de ejemplo</footer></blockquote><blockquote><div class="stars">★★★★★</div><p>“Celebramos un cumpleaños y nos trataron de lujo.”</p><footer>Cliente habitual · reseña de ejemplo</footer></blockquote></div></div>
+<div class="mk-sec"><div class="mk-cols"><div><h4>Horario</h4><table><tr><td>Martes a jueves</td><td>12:00–16:00 · 19:00–23:00</td></tr><tr><td>Viernes y sábado</td><td>12:00–00:00</td></tr><tr><td>Domingo</td><td>12:00–17:00</td></tr><tr><td>Lunes</td><td>Cerrado</td></tr></table></div>
+<div><h4>Dónde estamos</h4><p>C. Cruz de los Caminos, 2 · El Esparragal (Murcia)</p><p><a class="mk-btn" href="https://www.google.com/maps/search/?api=1&query=El%20Corralico%20de%20Tana%20Calle%20Cruz%20de%20los%20Caminos%202%20El%20Esparragal%20Murcia" target="_blank" rel="noopener">Cómo llegar</a></p><p class="mk-ex">Botón directo a Google Maps con la ruta desde donde esté el cliente.</p></div></div></div>
+<div class="mk-sec alt"><h4>Preguntas frecuentes</h4><details><summary>¿Se puede reservar la terraza?</summary><p>Sí, para grupos y celebraciones. Llámanos con tiempo.</p></details><details><summary>¿Tenéis opciones sin gluten?</summary><p>Pregúntanos y te decimos qué podemos adaptar.</p></details><details><summary>¿Dónde puedo ver la carta?</summary><p>Aquí mismo, siempre actualizada, sin depender de Facebook.</p></details></div>
+<div class="mk-foot"><span>El Corralico de Tana · C. Cruz de los Caminos, 2, El Esparragal · 868 08 09 98</span><a href="tel:+34868080998">Llamar</a></div>
+</div></section>
 <p class="note">Vista previa de ejemplo sin compromiso: las imágenes y textos de la maqueta son de muestra y no representan trabajos, platos ni servicios reales del negocio. En la web final pondríamos vuestras fotos, vuestros servicios y vuestros precios reales.</p>
 <section class="panel"><h2>La oferta, con precio cerrado</h2>
 <p class="price">49&nbsp;€/mes <small>sin pago inicial · IVA incluido</small></p>
