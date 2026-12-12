@@ -32,23 +32,68 @@ footer{color:#bdb4d6;font-size:.92rem;border-top:1px solid #3b3358;margin-top:40
 .sticky .p{font-weight:800;font-size:1.15rem}.sticky small{display:block;color:#bdb4d6;font-weight:400;font-size:.78rem}
 .sticky a{background:#c6f16d;color:#1a2405;padding:11px 16px;border-radius:11px;font-weight:800;text-decoration:none;white-space:nowrap}
 @media(max-width:560px){.biz{padding:26px 18px}.grid,.tiles{padding-left:14px;padding-right:14px}}
+
+/* --- Maqueta enriquecida --- */
+.mk{--a:#b45309;--b:#1c1917;--c:#fff7ed;background:#fff;color:#222}
+.mk-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 22px;background:var(--b);color:#fff;flex-wrap:wrap}
+.mk-nav b{font-size:1.05rem;letter-spacing:.02em}.mk-nav nav{display:flex;gap:16px;font-size:.88rem;opacity:.92;flex-wrap:wrap}
+.mk-nav .cta{background:var(--a);color:#fff;padding:8px 14px;border-radius:999px;font-weight:700;text-decoration:none}
+.mk-hero{position:relative;padding:52px 26px 44px;color:#fff;overflow:hidden;background:linear-gradient(120deg,var(--b) 30%,var(--a) 130%)}
+.mk-hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 15%,rgba(255,255,255,.28),transparent 34%),radial-gradient(circle at 70% 90%,rgba(0,0,0,.35),transparent 45%)}
+.mk-hero>*{position:relative}.mk-kicker{text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;font-weight:800;opacity:.9}
+.mk-hero h3{font-size:clamp(2rem,5.5vw,3.4rem);line-height:1.05;margin:.15em 0}.mk-hero p{max-width:34em}
+.mk-badge{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:4px 12px;border-radius:999px;font-size:.9rem}
+.mk-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.mk-btn{background:var(--a);color:#fff!important;padding:13px 20px;border-radius:12px;font-weight:800;text-decoration:none}
+.mk-btn.ghost{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.5)}
+.mk-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));background:var(--c);border-bottom:1px solid #eee}
+.mk-stats div{padding:16px;text-align:center}.mk-stats b{display:block;font-size:1.35rem;color:var(--a)}.mk-stats span{font-size:.82rem;color:#555}
+.mk-sec{padding:30px 26px}.mk-sec.alt{background:var(--c)}
+.mk-sec h4{font-size:1.55rem;margin:0 0 4px;color:var(--b)}.mk-sub{color:#666;margin:0 0 18px}
+.mk-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:6px 34px}
+.mk-item{display:flex;justify-content:space-between;gap:14px;padding:11px 2px;border-bottom:1px dotted #cbb}
+.mk-item b{display:block}.mk-item small{color:#666}.mk-price{font-weight:800;color:var(--a);white-space:nowrap;font-size:1.05rem}
+.mk-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.mk-card{background:#fff;border:1px solid #eee;border-top:4px solid var(--a);border-radius:14px;padding:18px;box-shadow:0 6px 18px rgba(0,0,0,.05)}
+.mk-card h5{margin:.2em 0;font-size:1.05rem}.mk-card .mk-price{font-size:1.3rem}
+.mk-gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.mk-tile{height:130px;border-radius:14px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;font-weight:700;background:linear-gradient(150deg,var(--a),var(--b));position:relative;overflow:hidden}
+.mk-tile:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 10%,rgba(255,255,255,.35),transparent 40%)}
+.mk-tile span{position:relative}.mk-tile small{position:relative;font-weight:400;opacity:.85}
+.mk-rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.mk-rev blockquote{margin:0;background:#fff;border:1px solid #eee;border-radius:14px;padding:16px}
+.mk-rev .stars{color:#f59e0b;letter-spacing:2px}.mk-rev footer{border:0;margin:8px 0 0;padding:0;color:#666;font-size:.88rem}
+.mk-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.mk-book{background:var(--b);color:#fff;border-radius:16px;padding:22px}
+.mk-book h4{color:#fff}.mk-chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.mk-chips span{border:1px solid rgba(255,255,255,.45);padding:7px 12px;border-radius:999px;font-size:.9rem}
+.mk-chips span.on{background:var(--a);border-color:var(--a);font-weight:700}
+.mk table{width:100%;border-collapse:collapse}.mk td{padding:7px 4px;border-bottom:1px solid #eee}.mk td:last-child{text-align:right;font-weight:600}
+.mk details{border:1px solid #eee;border-radius:12px;padding:13px 16px;margin:10px 0;background:#fff}
+.mk summary{font-weight:700;cursor:pointer}.mk details p{color:#555;margin:.6em 0 0}
+.mk-foot{background:var(--b);color:#ddd;padding:24px 26px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.mk-foot a{color:#fff;font-weight:700}.mk-ex{font-size:.8rem;color:#888}
+@media(max-width:560px){.mk-sec{padding:24px 16px}.mk-hero{padding:38px 18px 32px}.mk-nav{padding:12px 16px}}
 </style></head><body><div class="wrap">
 <header><div class="logo"><b>P.</b> Pragmatic AI</div><div class="tagline">Webs modernas para negocios locales</div></header>
 <p class="lead">Somos <strong>Pragmatic AI</strong>, programadores emprendedores con años de experiencia en el sector tecnológico: desarrollo de software, automatización de procesos y soluciones con inteligencia artificial. Ahora ponemos esa experiencia al servicio de los negocios de nuestra zona, con webs modernas, precios claros y sin complicaciones.</p>
 <h1>Así podría verse la web de <span class="accent">Los Fogones de María</span></h1>
 <p class="lead">Hemos preparado esta vista previa expresamente para vuestro negocio. Sin compromiso y sin llamadas: miradla tranquilamente y, si os encaja, contratadla online al final de esta página.</p>
 <section class="mock" aria-label="Maqueta de la web">
-<div class="mock-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span> www.los-fogones-de-maria.es</div>
-<div class="biz" style="background:linear-gradient(135deg,#431407,#c2410c)">
-<span class="rate">★ Cocina casera murciana</span>
-<h3>Los Fogones de María</h3>
-<p><strong>Menú diario, brasa y paella a leña</strong></p><p>Carnes y pescados a la brasa, paella a leña y menú diario como en casa. Reserva tu mesa por WhatsApp.</p>
-<p>Cobatillas (Murcia) · 678 05 33 46</p>
-<a class="btn btn-biz" style="background:#fb923c" href="https://wa.me/34678053346">Reservar por WhatsApp</a>
-</div>
-<div class="grid"><div class="card"><h4>Menú diario</h4><p>Platos caseros cada día.</p></div><div class="card"><h4>Brasa</h4><p>Carnes y pescados a la brasa.</p></div><div class="card"><h4>Paella a leña</h4><p>Arroces por encargo.</p></div><div class="card"><h4>Reservas</h4><p>Reserva mesa por WhatsApp.</p></div></div>
-<div class="tiles"><div class="tile" style="background:linear-gradient(135deg,#c2410c,#431407)">Menú diario · foto de muestra</div><div class="tile" style="background:linear-gradient(135deg,#c2410c,#431407)">Brasa · foto de muestra</div><div class="tile" style="background:linear-gradient(135deg,#c2410c,#431407)">Paella a leña · foto de muestra</div><div class="tile" style="background:linear-gradient(135deg,#c2410c,#431407)">Reservas · foto de muestra</div></div>
-</section>
+<div class="mock-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span> www.losfogonesdemaria.es</div>
+<div class="mk" style="--a:#c2410c;--b:#431407;--c:#fff7ed">
+<div class="mk-nav"><b>Los Fogones de María</b><nav><span>Menú del día</span><span>Carta</span><span>La brasa</span><span>Opiniones</span><span>Reservas</span></nav><a class="cta" href="https://wa.me/34678053346">Reservar mesa</a></div>
+<div class="mk-hero"><span class="mk-badge">★ Cocina de leña y brasa</span><p class="mk-kicker">Cocina casera murciana · Cobatillas</p><h3>Como en casa, pero sin fregar.</h3><p>Menú del día casero, carnes y pescados a la brasa y paella a leña los fines de semana. En Cobatillas, el sitio de los que quieren comer bien sin complicarse.</p><div class="mk-btns"><a class="mk-btn " href="https://wa.me/34678053346">Reservar mesa por WhatsApp</a><a class="mk-btn ghost" href="#">Ver el menú de hoy</a></div></div>
+<div class="mk-stats"><div><b>Menú diario</b><span>de lunes a viernes</span></div><div><b>Paella a leña</b><span>sábados y domingos</span></div><div><b>Brasa</b><span>carnes y pescados</span></div><div><b>678 05 33 46</b><span>reservas y encargos</span></div></div>
+<div class="mk-sec"><h4>Menú del día y especialidades</h4><p class="mk-sub">Precios de ejemplo: en la web final pondríamos vuestro menú y precios reales, actualizables cada mañana en un minuto.</p><div class="mk-list"><div class="mk-item"><div><b>Menú del día</b><small>Primero, segundo, pan, bebida y postre o café</small></div><span class="mk-price">12,50 €</span></div><div class="mk-item"><div><b>Paella a leña (mín. 2 pers.)</b><small>De conejo y pollo, como manda la tradición</small></div><span class="mk-price">16 €/pers.</span></div><div class="mk-item"><div><b>Chuletón a la brasa</b><small>Madurado, al punto que pidas</small></div><span class="mk-price">24 €</span></div><div class="mk-item"><div><b>Pulpo a la brasa</b><small>Con patata confitada y pimentón de Murcia</small></div><span class="mk-price">18 €</span></div><div class="mk-item"><div><b>Ensalada murciana</b><small>Tomate, atún, huevo y olivas</small></div><span class="mk-price">9 €</span></div><div class="mk-item"><div><b>Paparajotes</b><small>El postre murciano de toda la vida</small></div><span class="mk-price">5 €</span></div></div></div>
+<div class="mk-sec alt"><div class="mk-book"><h4>Reserva tu mesa</h4><p>Dinos cuántos sois y a qué hora, y te lo confirmamos por WhatsApp. Para paellas y grupos, mejor con un día de antelación.</p><div class="mk-chips"><span class="on">2 personas</span><span class="">4 personas</span><span class="">Grupo +8</span><span>Hoy 14:00</span><span>Hoy 21:00</span><span>Mañana 14:00</span><span>Domingo paella</span></div><a class="mk-btn" href="https://wa.me/34678053346">Reservar por WhatsApp</a></div></div>
+<div class="mk-sec"><h4>Galería</h4><p class="mk-sub">Aquí irían vuestras fotos reales: el local, vuestro trabajo y vuestros platos o cortes.</p><div class="mk-gal"><div class="mk-tile" style="background:linear-gradient(150deg,#c2410c,#431407)"><span>Paella a leña</span><small>foto de muestra</small></div><div class="mk-tile" style="background:linear-gradient(150deg,#9a3412,#7c2d12)"><span>Chuletón a la brasa</span><small>foto de muestra</small></div><div class="mk-tile" style="background:linear-gradient(150deg,#ea580c,#431407)"><span>Menú del día</span><small>foto de muestra</small></div><div class="mk-tile" style="background:linear-gradient(150deg,#7c2d12,#292524)"><span>El comedor</span><small>foto de muestra</small></div></div></div>
+<div class="mk-sec alt"><h4>Lo que dicen los clientes</h4><p class="mk-sub">Vuestra valoración de Google, bien visible, para que quien os descubra confíe a la primera.</p><div class="mk-rev"><blockquote><div class="stars">★★★★★</div><p>“La paella a leña de los domingos es otro nivel. Sabe a pueblo, a casa.”</p><footer>Cliente de Cobatillas · reseña de ejemplo</footer></blockquote><blockquote><div class="stars">★★★★★</div><p>“Menú casero, abundante y a buen precio. Venimos cada semana.”</p><footer>Vecinos de El Esparragal · reseña de ejemplo</footer></blockquote><blockquote><div class="stars">★★★★★</div><p>“El chuletón a la brasa, espectacular. Y el trato, como de familia.”</p><footer>Cliente habitual · reseña de ejemplo</footer></blockquote></div></div>
+<div class="mk-sec"><div class="mk-cols"><div><h4>Horario</h4><table><tr><td>Martes a viernes</td><td>13:00–16:00 · 20:00–23:00</td></tr><tr><td>Sábado y domingo</td><td>13:00–17:00 · 20:00–23:30</td></tr><tr><td>Lunes</td><td>Cerrado por descanso</td></tr></table></div>
+<div><h4>Dónde estamos</h4><p>Cobatillas (Murcia)</p><p><a class="mk-btn" href="https://www.google.com/maps/search/?api=1&query=Los%20Fogones%20de%20Mar%C3%ADa%20Cobatillas%20Murcia" target="_blank" rel="noopener">Cómo llegar</a></p><p class="mk-ex">Botón directo a Google Maps con la ruta desde donde esté el cliente.</p></div></div></div>
+<div class="mk-sec alt"><h4>Preguntas frecuentes</h4><details><summary>¿Hay que reservar para la paella?</summary><p>Sí, la hacemos por encargo para que salga en su punto. Llámanos o escríbenos el día antes.</p></details><details><summary>¿Tenéis menú para grupos?</summary><p>Sí, menús cerrados para celebraciones. Pregúntanos sin compromiso.</p></details><details><summary>¿Se puede pedir para llevar?</summary><p>Claro: menú, paellas y brasa para recoger.</p></details></div>
+<div class="mk-foot"><span>Los Fogones de María · Cobatillas (Murcia) · 678 05 33 46</span><a href="https://wa.me/34678053346">Reservar mesa</a></div>
+</div></section>
 <p class="note">Vista previa de ejemplo sin compromiso: las imágenes y textos de la maqueta son de muestra y no representan trabajos, platos ni servicios reales del negocio. En la web final pondríamos vuestras fotos, vuestros servicios y vuestros precios reales.</p>
 <section class="panel"><h2>La oferta, con precio cerrado</h2>
 <p class="price">49&nbsp;€/mes <small>sin pago inicial · IVA incluido</small></p>
