@@ -532,10 +532,10 @@
   <!-- ============ OFERTA ============ -->
   <section class="offer" aria-labelledby="oferta">
     <h2 id="oferta">2 · La propuesta, con el precio delante</h2>
-    <p class="sub">Sin pago inicial y sin sorpresas: una cuota mensual que incluye la web y todo lo que necesita para seguir funcionando. Como un gasto más del negocio, pero que trae clientes.</p>
+    <p class="sub">Sin coste de diseño ni de alta y sin sorpresas: primera mensualidad al contratar y una cuota mensual que incluye la web y todo lo que necesita para seguir funcionando. Como un gasto más del negocio, pero que trae clientes.</p>
     <div class="price-row">
       <div class="price">49&nbsp;€<small>/mes</small></div>
-      <p class="price-terms"><b>Sin pago inicial</b> · IVA incluido<br/>Permanencia mínima de 12 meses (588&nbsp;€ el primer año)</p>
+      <p class="price-terms"><b>Sin coste de diseño ni de alta</b> · IVA incluido<br/>Primera mensualidad al contratar<br/>Permanencia mínima de 12 meses (588&nbsp;€ el primer año)</p>
     </div>
     <div class="offer-grid">
       <div>
@@ -614,7 +614,7 @@
           </div>
           <label class="accept">
             <input type="checkbox" id="f-accept" />
-            <span>Acepto contratar la web para <strong>Cross Camp Murcia</strong> por <strong>49&nbsp;€/mes, IVA incluido, sin pago inicial y con permanencia mínima de 12 meses</strong>.</span>
+            <span>Acepto contratar la web para <strong>Cross Camp Murcia</strong> por <strong>49&nbsp;€/mes, IVA incluido, sin coste de diseño ni de alta, primera mensualidad al contratar y permanencia mínima de 12 meses</strong>.</span>
           </label>
           <label class="accept optional">
             <input type="checkbox" id="f-social" />
@@ -653,7 +653,7 @@
     <p class="intro-p">Lo que suele preguntar un negocio antes de decir que sí.</p>
     <div class="faq">
       <details>
-        <summary>¿De verdad no hay pago inicial?</summary>
+        <summary>¿Hay algún pago de diseño o de alta?</summary>
         <p>De verdad. El diseño, el dominio y la puesta en marcha van dentro de la cuota de 49&nbsp;€/mes. Por eso pedimos una permanencia mínima de 12 meses: es la forma de repartir ese trabajo inicial sin que tengáis que soltar un pago grande de golpe.</p>
       </details>
       <details>
@@ -686,7 +686,7 @@
 </div>
 
 <div class="sticky-bar">
-  <div class="p"><span id="sticky-price">49&nbsp;€/mes</span><small id="sticky-sub">Sin pago inicial · IVA incl.</small></div>
+  <div class="p"><span id="sticky-price">49&nbsp;€/mes</span><small id="sticky-sub">Sin coste de diseño ni alta · IVA incl.</small></div>
   <a class="btn" href="#contratar" id="sticky-btn">Quiero mi web</a>
 </div>
 
@@ -741,7 +741,7 @@
     stickyPrice.textContent = total + ' €/mes';
     stickySub.textContent = socialInput.checked
       ? 'Web + redes · IVA incl.'
-      : 'Sin pago inicial · IVA incl.';
+      : 'Sin coste de diseño ni alta · IVA incl.';
     stickyBtn.textContent = socialInput.checked ? 'Quiero web + redes' : 'Quiero mi web';
     // Si la solicitud ya se generó, se regenera con el nuevo total.
     if (result.classList.contains('show')) buildSummary();
@@ -775,7 +775,7 @@
     var contact = contactInput.value.trim();
     summary.value =
       'Hola Pragmatic AI, soy ' + name + ', de Cross Camp Murcia.\n' +
-      'Quiero contratar la web por 49 €/mes (IVA incluido, sin pago inicial, permanencia mínima de 12 meses).\n' +
+      'Quiero contratar la web por 49 €/mes (IVA incluido, sin coste de diseño ni de alta, primera mensualidad al contratar, permanencia mínima de 12 meses).\n' +
       (socialInput.checked
         ? 'Quiero añadir también el extra de redes sociales (+29 €/mes): 8 publicaciones al mes en Instagram y Facebook.\n'
         : 'Sin el extra de redes sociales.\n') +
