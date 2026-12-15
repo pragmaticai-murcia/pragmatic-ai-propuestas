@@ -1,115 +1,241 @@
 <!DOCTYPE html>
-<html lang="es"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Clínica Marín · Podología en Alcantarilla</title>
-<meta name="description" content="Podología en Alcantarilla. Pedir cita por teléfono o WhatsApp.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<title>Clínica Marín · Alcantarilla</title>
+<meta name="description" content="Podología en la calle de José Ortega y Gasset, 59, barrio de , Salamanca (Alcantarilla).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff;--soft:#eef7f8;--ink:#12242e;--muted:#5a6d76;--acc:#0f8b8d;--accd:#0b6b6d;--line:#e2eaed;--sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
+:root{--bg:#ffffff;--soft:#eef7f8;--ink:#0f2a33;--muted:#55707a;--teal:#0f8b8d;--teal-d:#0b6b6d;--mint:#cdeceb;--line:#d9e8ea;--sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
-img{max-width:100%;height:auto;display:block}a{color:inherit}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
 .wrap{width:min(1140px,100% - 40px);margin-inline:auto}
-.banner{background:var(--ink);color:#e8f0f2;text-align:center;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;padding:7px 12px}
+.banner{background:var(--ink);color:#d6ecec;text-align:center;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;padding:7px 12px}
 .top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
-.logo{text-decoration:none;font-weight:800;letter-spacing:-.01em;font-size:1.02rem;line-height:1.15}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:-.01em;font-size:1.02rem;line-height:1.15}
 .logo small{display:block;font-weight:500;color:var(--muted);font-size:.72rem;letter-spacing:.04em}
-nav{display:none;gap:24px;font-size:.9rem;font-weight:600}nav a{text-decoration:none;color:var(--muted)}
+.logo svg{flex:none}
+nav{display:none;gap:24px;font-size:.9rem;font-weight:600}
+nav a{text-decoration:none;color:var(--muted)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:12px;text-decoration:none;font-weight:700;font-size:.92rem;border:1.5px solid transparent;white-space:nowrap}
-.btn-primary{background:var(--acc);color:#fff}.btn-wa{background:#1fa855;color:#fff}
-.btn-ghost{border-color:var(--line);color:var(--ink);background:#fff}.top .btn{padding:9px 16px;font-size:.85rem}
-.hero{background:linear-gradient(180deg,var(--soft),#fff);padding:40px 0 64px}.hero .wrap{display:grid;gap:32px}
-.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.82rem;font-weight:600;color:var(--accd);margin:0 0 18px}
-.pill i{width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.btn-primary{background:var(--teal);color:#fff}
+.btn-wa{background:#1fa855;color:#fff}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:#fff}
+.top .btn{padding:9px 16px;font-size:.85rem}
+.hero{background:linear-gradient(180deg,var(--soft),#fff);padding:40px 0 56px}
+.hero .wrap{display:grid;gap:32px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.82rem;font-weight:600;color:var(--teal-d);margin:0 0 18px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--teal)}
 h1{font-size:clamp(2.2rem,7vw,3.9rem);line-height:1.05;letter-spacing:-.03em;font-weight:800;margin:0 0 16px}
-h1 span{color:var(--acc)}.lead{color:var(--muted);font-size:1.08rem;margin:0 0 26px;max-width:34em}
+h1 span{color:var(--teal)}
+.lead{color:var(--muted);font-size:1.08rem;margin:0 0 26px;max-width:34em}
 .cta{display:flex;flex-wrap:wrap;gap:10px}
 .trust{display:flex;flex-wrap:wrap;gap:18px 28px;margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
-.trust div b{display:block;font-size:1.35rem;letter-spacing:-.02em}.trust div span{font-size:.82rem;color:var(--muted)}
-.hero-media{position:relative}.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:28px;box-shadow:0 24px 50px -24px rgba(18,36,46,.35)}
-.hero-card{position:absolute;right:14px;bottom:-18px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 12px 30px -12px rgba(18,36,46,.3)}
-.hero-card b{font-size:1.6rem;line-height:1}.hero-card small{display:block;color:var(--muted);font-size:.76rem}
+.trust div b{display:block;font-size:1.35rem;letter-spacing:-.02em}
+.trust div span{font-size:.82rem;color:var(--muted)}
+.hero-media{position:relative}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:28px;box-shadow:0 24px 50px -24px rgba(15,42,51,.35)}
+.hero-card{position:absolute;right:14px;bottom:-18px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 12px 30px -12px rgba(15,42,51,.3)}
+.hero-card b{font-size:1.6rem;line-height:1}
+.hero-card small{display:block;color:var(--muted);font-size:.76rem}
 .stars{color:#f2b233;letter-spacing:1px}
-section{padding:64px 0}.alt{background:var(--soft)}
+section{padding:64px 0}
+.alt{background:var(--soft)}
 h2{font-size:clamp(1.8rem,4.5vw,2.6rem);letter-spacing:-.025em;line-height:1.1;margin:0 0 10px;font-weight:800}
-.kicker{color:var(--acc);font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 8px}
+.kicker{color:var(--teal);font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 8px}
 .sub{color:var(--muted);margin:0 0 30px;max-width:42em}
-.tag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:1px dashed var(--acc);color:var(--accd);border-radius:999px;padding:3px 10px;margin-bottom:12px}
-.grid{display:grid;gap:14px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
-.card h3{margin:0 0 6px;font-size:1.08rem;font-weight:700}.card p{margin:0;color:var(--muted);font-size:.93rem}
-.split{display:grid;gap:28px}.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px}
-.score{display:flex;align-items:center;gap:18px}.score .big{font-size:3rem;font-weight:800;letter-spacing:-.03em;line-height:1}
-.note{color:var(--muted);font-size:.9rem}.addr{font-size:1.15rem;font-weight:700;margin:0 0 4px}
-.map iframe{width:100%;height:320px;border:0;border-radius:20px}
-.contact{background:var(--ink);color:#fff;border-radius:24px;padding:36px;text-align:center}
-.contact p{color:#c7d6db}.contact .phone{display:block;font-size:clamp(1.6rem,5vw,2.4rem);font-weight:800;letter-spacing:-.02em;text-decoration:none;margin:10px 0 20px}
+.tag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:1px dashed #9cc6c7;color:var(--teal-d);border-radius:999px;padding:3px 10px;margin-bottom:12px}
+.grid{display:grid;gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.card .ic{width:44px;height:44px;border-radius:12px;background:var(--mint);display:grid;place-items:center;margin-bottom:14px;color:var(--teal-d)}
+.card h3{margin:0 0 6px;font-size:1.08rem;font-weight:700}
+.card p{margin:0;color:var(--muted);font-size:.93rem}
+.card.real{border-color:var(--teal);box-shadow:0 0 0 3px rgba(15,139,141,.12)}
+.card .mini{display:inline-block;font-size:.68rem;font-weight:700;color:var(--teal-d);background:var(--mint);border-radius:6px;padding:2px 7px;margin-bottom:8px}
+.split{display:grid;gap:32px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px 24px}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.hours li:last-child{border-bottom:0}
+.hours li span:last-child{font-weight:600;font-variant-numeric:tabular-nums}
+.hours li.closed span:last-child{color:var(--muted);font-weight:500}
+.score{display:flex;align-items:center;gap:18px}
+.score .big{font-size:3.6rem;font-weight:800;letter-spacing:-.04em;line-height:1}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{background:var(--soft);border-radius:999px;padding:5px 12px;font-size:.82rem;font-weight:600;color:var(--teal-d)}
+.note{font-size:.8rem;color:var(--muted);margin:14px 0 0}
+.map{border-radius:20px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:#e6eef0}
+.map iframe{width:100%;height:100%;border:0;display:block}
+.addr{font-size:1.25rem;font-weight:700;margin:0 0 4px}
+.info{list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:8px;color:var(--muted);font-size:.93rem}
+.info li{display:flex;gap:10px}
+.info li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--teal);margin-top:.55em}
+.contact{background:var(--ink);color:#fff;border-radius:24px;padding:40px 26px;text-align:center}
+.contact h2{color:#fff}
+.contact p{color:#b9d3d6}
+.contact .phone{display:block;font-size:2.3rem;font-weight:800;letter-spacing:-.02em;text-decoration:none;margin:10px 0 22px}
 .contact .cta{justify-content:center}
-.offer{background:var(--soft);border:1px solid var(--line);border-radius:24px;padding:32px;text-align:center}
-.offer .price{font-size:2.2rem;font-weight:800;letter-spacing:-.03em}.offer .price small{font-size:1rem;color:var(--muted);font-weight:600}
-footer{padding:36px 0 90px;color:var(--muted);font-size:.85rem}footer .wrap{display:grid;gap:6px}
-.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
-.mobile-bar .btn{flex:1}
-@media(min-width:860px){nav{display:flex}.hero .wrap{grid-template-columns:1.05fr .95fr;align-items:center}.grid{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:1fr 1fr}.mobile-bar{display:none}footer{padding-bottom:36px}}
-</style></head>
+.contact .btn-ghost{background:transparent;color:#fff;border-color:#3d5a63}
+footer{padding:36px 0 104px;font-size:.84rem;color:var(--muted);border-top:1px solid var(--line)}
+footer .wrap{display:grid;gap:10px}
+footer strong{color:var(--ink)}
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+.mobile-bar .btn{padding:12px 10px}
+@media(min-width:820px){
+ nav{display:flex}
+ .hero{padding:72px 0 84px}
+ .hero .wrap{grid-template-columns:1.05fr .95fr;align-items:center;gap:56px}
+ .grid{grid-template-columns:repeat(3,1fr)}
+ .split{grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+ .map{aspect-ratio:16/10}
+ footer{padding-bottom:36px}
+ .mobile-bar{display:none}
+}
+</style>
+</head>
 <body>
 <div class="banner">Propuesta de diseño – web de muestra</div>
-<header class="top"><div class="wrap">
-<a class="logo" href="#inicio">Clínica Marín<small>Podología · Alcantarilla</small></a>
-<nav><a href="#servicios">Servicios</a><a href="#opiniones">Opiniones</a><a href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a></nav>
-<a class="btn btn-primary" href="https://wa.me/34609917172" target="_blank" rel="noopener">Pedir cita</a>
-</div></header>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#inicio">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#0f8b8d"/><path d="M17 8c-3.2 0-4.2 1.6-6 1.6-1.2 0-2 .9-2 2.6 0 3.2 1.3 5.2 2 8.2.5 2.2.6 5.6 2 5.6 1.6 0 1.3-4.6 4-4.6s2.4 4.6 4 4.6c1.4 0 1.5-3.4 2-5.6.7-3 2-5 2-8.2 0-1.7-.8-2.6-2-2.6-1.8 0-2.8-1.6-6-1.6z" fill="#fff"/></svg>
+      <span>Clínica Marín<small>Podología · Carillas</small></span>
+    </a>
+    <nav aria-label="Principal">
+      <a href="#tratamientos">Tratamientos</a><a href="#horario">Horario</a><a href="#opiniones">Opiniones</a><a href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-primary" href="tel:+34609917172">Pedir cita</a>
+  </div>
+</header>
+
 <main id="inicio">
-<section class="hero"><div class="wrap">
-<div>
-<p class="pill"><i></i>Podología en Alcantarilla</p>
-<h1>Clínica Marín</h1>
-<p class="lead">Tu podología de confianza en Alcantarilla. Escríbenos por WhatsApp o llámanos y te atendemos sin esperas.</p>
-<div class="cta"><a class="btn btn-primary" href="tel:+34609917172">Llamar · 609 91 71 72</a>
-<a class="btn btn-wa" href="https://wa.me/34609917172" target="_blank" rel="noopener">WhatsApp</a></div>
-<div class="trust"><div><b>4,5 ★</b><span>Valoración en Google</span></div>
-<div><b>Alcantarilla</b><span>Trato cercano y directo</span></div></div>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="pill"><i></i>Podología en  · Alcantarilla</p>
+      <h1>Clínica Marín <span>Clínica Marín</span></h1>
+      <p class="lead">Estamos en la calle de José Ortega y Gasset, 59. Pide tu cita por teléfono o por WhatsApp.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="tel:+34609917172">Llamar · 609 91 71 72</a>
+        <a class="btn btn-wa" href="https://wa.me/34609917172" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <div class="trust">
+        <div><b>4,5 ★</b><span>reseñas en Google en Google</span></div>
+        <div><b>L–V y sábados</b><span>También abrimos el sábado por la tarde</span></div>
+        <div><b>Accesible</b><span>Acceso para sillas de ruedas</span></div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="../assets/hero-esthetic-dental-pro.jpg" alt="Consulta dental luminosa y moderna (imagen de archivo)" width="1600" height="1067" fetchpriority="high">
+      <div class="hero-card"><b>4,5</b><div><span class="stars">★★★★★</span><small>reseñas en Google en Google</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="tratamientos">
+  <div class="wrap">
+    <span class="tag">Tratamientos de ejemplo</span>
+    <p class="kicker">Tratamientos</p>
+    <h2>Cuidamos tu sonrisa</h2>
+    <p class="sub">do orientativo. Se sustituirá por los tratamientos reales de la clínica. Los marcados como «según su ficha» aparecen en la información pública del centro.</p>
+    <div class="grid">
+      <div class="card real"><span class="mini">Según su nombre</span><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-2.6 0-3.4 1.3-5 1.3-1 0-1.7.8-1.7 2.2 0 2.7 1.1 4.4 1.7 6.9.4 1.9.5 4.6 1.7 4.6 1.3 0 1.1-3.8 3.3-3.8s2 3.8 3.3 3.8c1.2 0 1.3-2.7 1.7-4.6.6-2.5 1.7-4.2 1.7-6.9 0-1.4-.7-2.2-1.7-2.2-1.6 0-2.4-1.3-5-1.3z"/></svg></div><h3>Quiropodia</h3><p>Durezas, callos y uñas encarnadas con instrumental estéril.</p></div>
+      <div class="card real"><span class="mini">Según su ficha</span><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.8 4.7L18.5 9l-4.7 1.8L12 15.5l-1.8-4.7L5.5 9l4.7-1.3z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></div><h3>Estudio de la pisada</h3><p>Análisis de tu forma de caminar y plantillas a medida.</p></div>
+      <div class="card real"><span class="mini">Según su ficha</span><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-3.5 3.7-5.5 7-5.5s6 2 7 5.5"/></svg></div><h3>Pie diabético</h3><p>Revisiones y cuidados específicos con seguimiento.</p></div>
+      <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M12 4v16" transform="rotate(45 12 12)"/><circle cx="12" cy="12" r="9"/></svg></div><h3>Uñas encarnadas</h3><p>Tratamiento conservador y cirugía menor si hace falta.</p></div>
+      <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="8" width="16" height="8" rx="2"/><path d="M8 8v8M12 8v8M16 8v8"/></svg></div><h3>Podología deportiva</h3><p>Prevención de lesiones y mejora del rendimiento.</p></div>
+      <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M5 9h14"/><circle cx="12" cy="12" r="9"/></svg></div><h3>Revisiones</h3><p>Control periódico para mantener tus pies sanos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap split">
+    <div id="horario" class="panel">
+      <p class="kicker">Horario</p>
+      <h2>Horario de la clínica</h2>
+      <ul class="hours">
+        <li><span>Lunes a viernes</span><span>10:00 – 20:00</span></li>
+        <li><span>Sábado</span><span>14:00 – 18:00</span></li>
+        <li class="closed"><span>Domingo</span><span>Cerrado</span></li>
+      </ul>
+      <p class="note">Se necesita cita previa. Horario publicado en la ficha del negocio.</p>
+    </div>
+    <div id="opiniones" class="panel">
+      <p class="kicker">Opiniones en Google</p>
+      <h2>Lo que dicen los pacientes</h2>
+      <div class="score">
+        <div class="big">4,5</div>
+        <div><span class="stars" style="font-size:1.3rem" aria-label="5 de 5 estrellas">★★★★★</span><div style="color:var(--muted)">reseñas en Google · 402 de cinco estrellas</div></div>
+      </div>
+      <p class="note">reseñas en Google y 1 de cuatro. Ninguna por debajo de cuatro.</p>
+      <div class="chips"><span>Cerámica</span><span>Diseño de sonrisa</span><span>Confianza</span><span>Estética</span><span>Dedicación</span></div>
+      <p class="note">Temas más mencionados en las reseñas, según el directorio público madridopolis.</p>
+    </div>
+  </div>
+</section>
+
+<section id="ubicacion">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">Ubicación</p>
+      <h2>Cómo llegar</h2>
+      <p class="addr">C. de José Ortega y Gasset, 59</p>
+      <p style="margin:0;color:var(--muted)"> · Alcantarilla</p>
+      <ul class="info">
+        <li>Acceso y aseo adaptados para sillas de ruedas</li>
+        <li>Pago con tarjeta y con móvil (NFC)</li>
+        <li>Aparcamiento de pago y aparcamiento en la calle</li>
+      </ul>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Clínica+Marín%2C+C.+de+Jos%C3%A9+Ortega+y+Gasset%2C+59%2C+Alcantarilla" target="_blank" rel="noopener">Abrir en Google Maps</a>
+    </div>
+    <div class="map">
+      <iframe title="Mapa: Clínica Marín, C. de José Ortega y Gasset, 59, Alcantarilla" src="https://www.google.com/maps?q=C.+de+Jos%C3%A9+Ortega+y+Gasset%2C+59%2C+Alcantarilla&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Pide tu cita</h2>
+      <p>Llámanos o escríbenos por WhatsApp.</p>
+      <a class="phone" href="tel:+34609917172">609 91 71 72</a>
+      <div class="cta">
+        <a class="btn btn-primary" href="tel:+34609917172">Llamar</a>
+        <a class="btn btn-wa" href="https://wa.me/34609917172" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section style="padding:0 0 64px"><div class="wrap"><div style="border:1px solid #e2eaed;border-radius:24px;padding:32px;text-align:center">
+<p style="font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 8px">Propuesta Pragmatic AI</p>
+<h2 style="margin:0 0 10px">Así se vería vuestra web</h2>
+<p style="color:#5a6d76;margin:0 auto 14px;max-width:42em">Web completa con vuestros servicios, ficha de Google optimizada y contacto directo por WhatsApp.</p>
+<div style="font-size:2.2rem;font-weight:800">49 €<small style="font-size:1rem;color:#5a6d76">/mes, IVA incluido · sin permanencia</small></div>
+<p style="color:#5a6d76">Sin coste de diseño ni de alta. Primera mensualidad al contratar, cancelable cuando queráis con 30 días de aviso.</p>
+<a href="mailto:info.pragmaticai@protonmail.com?subject=Quiero%20la%20web%20de%20Clínica%20Marín" style="display:inline-block;padding:13px 22px;border-radius:12px;background:#12242e;color:#fff;text-decoration:none;font-weight:700">Quiero esta web</a>
+</div></div></section></main>
+
+<footer>
+  <div class="wrap">
+    <strong>Clínica Marín</strong>
+    <span>C. de José Ortega y Gasset, 59 · , Alcantarilla · <a href="tel:+34609917172">609 91 71 72</a></span>
+    <span>Propuesta de diseño – web de muestra. Los tratamientos son orientativos. Imágenes de archivo de Unsplash (licencia Unsplash); no son de la clínica.</span>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-primary" href="tel:+34609917172">Llamar</a>
+  <a class="btn btn-wa" href="https://wa.me/34609917172" target="_blank" rel="noopener">WhatsApp</a>
 </div>
-<div class="hero-media"><img src="../assets/clinica.jpg" alt="Podología en Alcantarilla">
-<div class="hero-card"><b>4,5</b><div><span class="stars">★★★★★</span><small>Valoración en Google</small></div></div></div>
-</div></section>
-<section id="servicios"><div class="wrap">
-<p class="kicker">Servicios</p><h2>En qué podemos ayudarte</h2>
-<p class="sub">Servicios de ejemplo para la muestra; en la web definitiva pondremos los vuestros, con precios si queréis.</p>
-<div class="grid"><div class="card"><h3>Quiropodia</h3><p>Tratamiento de durezas, callos y uñas encarnadas con instrumental estéril.</p></div>
-<div class="card"><h3>Estudio de la pisada</h3><p>Análisis de tu forma de caminar y plantillas personalizadas.</p></div>
-<div class="card"><h3>Pie diabético</h3><p>Revisiones y cuidados específicos con seguimiento continuo.</p></div></div>
-</div></section>
-<section class="alt" id="opiniones"><div class="wrap split">
-<div class="panel"><p class="kicker">Opiniones en Google</p><h2>Lo que dicen los clientes</h2>
-<div class="score"><div class="big">4,5</div><div><span class="stars" style="font-size:1.3rem">★★★★★</span>
-<div style="color:var(--muted)">Valoración media en Google</div></div></div>
-<p class="note">Cada reseña nueva hace que te encuentren antes en Google cuando alguien busca en tu zona.</p></div>
-<div class="panel" id="ubicacion"><p class="kicker">Ubicación</p><h2>Cómo llegar</h2>
-<p class="addr">Alcantarilla</p><p class="note">En la web definitiva pondremos vuestra dirección exacta y el mapa.</p>
-<a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Clínica+Marín+Alcantarilla" target="_blank" rel="noopener">Abrir en Google Maps</a></div>
-</div></section>
-<section id="contacto" style="padding-top:0"><div class="wrap">
-<div class="contact"><h2>Pedir cita</h2><p>Llámanos o escríbenos por WhatsApp.</p>
-<a class="phone" href="tel:+34609917172">609 91 71 72</a>
-<div class="cta"><a class="btn btn-primary" href="tel:+34609917172">Llamar</a>
-<a class="btn btn-wa" href="https://wa.me/34609917172" target="_blank" rel="noopener">WhatsApp</a></div></div>
-</div></section>
-<section style="padding-top:0"><div class="wrap"><div class="offer">
-<p class="kicker">Propuesta Pragmatic AI</p>
-<h2>Así se vería vuestra web</h2>
-<p class="sub" style="margin-inline:auto">Web completa con vuestros servicios, ficha de Google optimizada y contacto directo por WhatsApp.</p>
-<div class="price">49 €<small>/mes, IVA incluido · sin permanencia</small></div>
-<p class="note">Sin coste de diseño ni de alta. Primera mensualidad al contratar, cancelable cuando queráis con 30 días de aviso.</p>
-<div class="cta" style="justify-content:center"><a class="btn btn-primary" href="mailto:info.pragmaticai@protonmail.com?subject=Quiero%20la%20web%20de%20Clínica%20Marín">Quiero esta web</a></div>
-</div></div></section>
-</main>
-<footer><div class="wrap"><strong>Clínica Marín</strong>
-<span>Podología · Alcantarilla · <a href="tel:+34609917172">609 91 71 72</a></span>
-<span>Propuesta de diseño – web de muestra de Pragmatic AI. Servicios orientativos e imagen de ejemplo.</span>
-</div></footer>
-<div class="mobile-bar"><a class="btn btn-primary" href="tel:+34609917172">Llamar</a>
-<a class="btn btn-wa" href="https://wa.me/34609917172" target="_blank" rel="noopener">WhatsApp</a></div>
-</body></html>
+</body>
+</html>
