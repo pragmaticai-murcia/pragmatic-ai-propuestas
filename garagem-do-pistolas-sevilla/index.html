@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Garagem do Pistolas Sevilla · Taller mecánico en Sevilla</title>
+<meta name="description" content="Garagem do Pistolas Sevilla en Sevilla.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Libre+Baskerville:ital@0;1&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#14110f;--bg2:#1d1916;--cream:#f1e7d6;--muted:#b3a695;--gold:#c8a25a;--red:#9e2b25;--line:#3a322b;--display:"Oswald","Arial Narrow",Impact,sans-serif;--serif:"Libre Baskerville",Georgia,serif;--sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cream);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+.banner{background:var(--gold);color:#1a1510;text-align:center;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;font-weight:600}
+.top{position:sticky;top:0;z-index:20;background:rgba(20,17,15,.94);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:var(--display);font-weight:600;font-size:1.35rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.logo span{color:var(--gold)}
+nav{display:none;gap:26px;font-family:var(--display);font-size:.95rem;letter-spacing:.12em;text-transform:uppercase}
+nav a{text-decoration:none;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 26px;text-decoration:none;font-family:var(--display);font-weight:500;font-size:1rem;letter-spacing:.14em;text-transform:uppercase;border:1.5px solid transparent;white-space:nowrap}
+.btn-primary{background:var(--gold);color:#1a1510}
+.btn-ghost{border-color:var(--gold);color:var(--gold)}
+.top .btn{padding:8px 16px;font-size:.88rem}
+.hero{position:relative;min-height:560px;display:flex;align-items:flex-end;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,17,15,.35) 0%,rgba(20,17,15,.75) 55%,rgba(20,17,15,.98) 100%)}
+.hero .wrap{position:relative;z-index:1;padding:80px 0 48px;text-align:center}
+.pole{display:inline-flex;align-items:center;gap:12px;font-family:var(--display);letter-spacing:.28em;text-transform:uppercase;font-size:.85rem;color:var(--gold);margin:0 0 14px}
+.pole::before,.pole::after{content:"";width:36px;height:1px;background:var(--gold)}
+h1{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(3.4rem,14vw,7rem);line-height:.9;letter-spacing:.04em;margin:0 0 16px}
+h1 span{display:block;color:var(--gold);font-size:.42em;letter-spacing:.5em;margin-top:10px;padding-left:.5em}
+.lead{font-family:var(--serif);font-style:italic;color:#dccfbc;margin:0 auto 28px;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.hero .rating{margin-top:26px;font-family:var(--display);letter-spacing:.1em;color:var(--cream)}
+.stars{color:var(--gold);letter-spacing:2px}
+section{padding:68px 0}
+.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.head{text-align:center;margin-bottom:36px}
+.kicker{font-family:var(--display);letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-size:.85rem;margin:0 0 8px}
+h2{font-family:var(--display);font-weight:600;text-transform:uppercase;font-size:clamp(2.2rem,6vw,3.4rem);letter-spacing:.06em;line-height:1;margin:0 0 12px}
+.sub{color:var(--muted);margin:0 auto;max-width:40em}
+.tag{display:inline-block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;border:1px dashed var(--gold);color:var(--gold);padding:3px 10px;margin-bottom:12px}
+.menu{max-width:760px;margin:0 auto;display:grid;gap:0}
+.item{display:grid;grid-template-columns:1fr;gap:4px;padding:20px 0;border-bottom:1px solid var(--line)}
+.item h3{font-family:var(--display);font-weight:500;text-transform:uppercase;letter-spacing:.1em;font-size:1.35rem;margin:0;display:flex;align-items:center;gap:12px}
+.item h3::before{content:"✦";color:var(--gold);font-size:.8rem}
+.item p{margin:0;color:var(--muted);padding-left:26px}
+.split{display:grid;gap:40px}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px dotted var(--line);font-family:var(--display);letter-spacing:.08em;text-transform:uppercase;font-size:1.05rem}
+.hours li span:last-child{color:var(--gold);font-variant-numeric:tabular-nums}
+.hours li.closed span:last-child{color:var(--muted)}
+.note{font-size:.82rem;color:var(--muted);margin:14px 0 0}
+.review-box{border:1px solid var(--gold);padding:34px 24px;text-align:center;position:relative}
+.review-box::before{content:"";position:absolute;inset:7px;border:1px solid var(--line);pointer-events:none}
+.big{font-family:var(--display);font-size:5.2rem;line-height:1;font-weight:600}
+.bars{margin:20px auto 0;max-width:340px;display:grid;gap:7px;text-align:left}
+.bar{display:grid;grid-template-columns:16px 1fr 50px;gap:10px;align-items:center;font-size:.8rem;color:var(--muted)}
+.bar i{display:block;height:6px;background:#332c26;overflow:hidden}
+.bar i b{display:block;height:100%;background:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+.chips span{border:1px solid var(--line);padding:4px 12px;font-size:.8rem;color:#dccfbc;font-family:var(--display);letter-spacing:.08em;text-transform:uppercase}
+.map{overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:#222;filter:grayscale(.6) sepia(.25)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+.addr{font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:1.6rem;margin:0 0 4px}
+.contact{text-align:center;border-top:3px double var(--gold);border-bottom:3px double var(--gold);padding:44px 20px}
+.contact .phone{display:block;font-family:var(--display);font-size:2.8rem;letter-spacing:.06em;text-decoration:none;color:var(--gold);margin:8px 0 22px}
+footer{padding:36px 0 104px;font-size:.84rem;color:var(--muted);text-align:center}
+footer .wrap{display:grid;gap:8px}
+footer strong{font-family:var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--cream);font-size:1.1rem}
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(20,17,15,.96);border-top:1px solid var(--line)}
+.mobile-bar .btn{padding:12px 10px}
+@media(min-width:820px){
+ nav{display:flex}
+ .hero{min-height:680px}
+ .hero .wrap{text-align:left;padding-bottom:72px}
+ .hero .lead{margin-left:0}
+ .cta{justify-content:flex-start}
+ .pole::before{display:none}
+ .split{grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+ .menu{grid-template-columns:1fr 1fr;column-gap:56px}
+ .map{aspect-ratio:16/10}
+ footer{padding-bottom:36px}
+ .mobile-bar{display:none}
+}
+</style>
+</head>
+<body>
+<div class="banner">Propuesta de diseño – web de muestra</div>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#inicio">Garagem do Pistolas Sevilla</a>
+    <nav aria-label="Principal">
+      <a href="#servicios">Servicios</a><a href="#horario">Horario</a><a href="#opiniones">Opiniones</a><a href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-primary" href="tel:+34674516803">Llamar</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <img class="bg" src="../assets/taller.jpg" alt="Taller mecánico en Sevilla" width="1600" height="1067" fetchpriority="high">
+  <div class="wrap">
+    <p class="pole">Taller mecánico · </p>
+    <h1>Garagem do Pistolas Sevilla</h1>
+    <p class="lead">Taller mecánico en Sevilla. Llámanos para pedir cita.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="tel:+34674516803">Llamar · 674 51 68 03</a>
+      <a class="btn btn-ghost" href="#horario">Ver horario</a>
+    </div>
+    <p class="rating"><span class="stars">★★★★★</span> &nbsp;4,8 · reseñas en Google en Google</p>
+  </div>
+</section>
+
+<section id="servicios">
+  <div class="wrap">
+    <div class="head">
+      <span class="tag">Servicios de ejemplo</span>
+      <p class="kicker">La carta</p>
+      <h2>Servicios</h2>
+      <p class="sub">do orientativo de servicios habituales de taller mecánico. Se sustituirá por los servicios y precios reales.</p>
+    </div>
+    <div class="menu">
+      <div class="item"><h3>Mecánica general</h3><p>Motor, frenos, suspensión y embrague.</p></div>
+      <div class="item"><h3>Mantenimiento</h3><p>Revisiones, aceite y filtros para que tu coche dure.</p></div>
+      <div class="item"><h3>Diagnóstico electrónico</h3><p>Localizamos la avería con equipo de diagnosis.</p></div>
+      <div class="item"><h3>Neumáticos</h3><p>Cambio, equilibrado y alineación.</p></div>
+      <div class="item"><h3>Aire acondicionado</h3><p>Carga y reparación del sistema de climatización.</p></div>
+      <div class="item"><h3>Presupuesto sin compromiso</h3><p>Precio cerrado antes de tocar nada.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap split">
+    <div id="horario">
+      <p class="kicker">Horario</p>
+      <h2>Cuándo abrimos</h2>
+      <ul class="hours">
+        <li><span>Lunes</span><span>11:00 – 21:00</span></li>
+        <li><span>Martes</span><span>12:00 – 21:00</span></li>
+        <li><span>Miércoles a viernes</span><span>10:30 – 21:00</span></li>
+        <li><span>Sábado</span><span>10:00 – 20:00</span></li>
+        <li class="closed"><span>Domingo</span><span>Cerrado</span></li>
+      </ul>
+      <p class="note">Horario publicado en la ficha del negocio. En festivos puede variar.</p>
+    </div>
+    <div id="opiniones" class="review-box">
+      <p class="kicker">Opiniones en Google</p>
+      <div class="big">4,8</div>
+      <span class="stars" style="font-size:1.3rem" aria-label="4,8 de 5 estrellas">★★★★★</span>
+      <p style="margin:6px 0 0;color:var(--muted)"><strong style="color:var(--cream)">reseñas en Google</strong> · 541 de cinco estrellas (97 %)</p>
+      <div class="bars" aria-hidden="true">
+        <div class="bar"><span>5</span><i><b style="width:97%"></b></i><span>97 %</span></div>
+        <div class="bar"><span>4</span><i><b style="width:1.1%"></b></i><span>1,1 %</span></div>
+        <div class="bar"><span>3</span><i><b style="width:0.2%"></b></i><span>0,2 %</span></div>
+        <div class="bar"><span>2</span><i><b style="width:0%"></b></i><span>0 %</span></div>
+        <div class="bar"><span>1</span><i><b style="width:1.8%"></b></i><span>1,8 %</span></div>
+      </div>
+      <div class="chips"><span>Trato cercano</span><span>Profesionalidad</span><span>Confianza</span></div>
+      
+    </div>
+  </div>
+</section>
+
+<section id="ubicacion">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">Ubicación</p>
+      <h2>Dónde estamos</h2>
+      <p class="addr">Sevilla</p>
+      <p style="margin:0 0 22px;color:var(--muted)">Centro, Sevilla</p>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Garagem+do+Pistolas+Sevilla+Sevilla"" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+    <div class="map">
+      <iframe title="Mapa: Garagem do Pistolas Sevilla, Sevilla, Sevilla" src="https://www.google.com/maps?q=Garagem+do+Pistolas+Sevilla+Sevilla&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <p class="kicker">Contacto</p>
+      <h2>Reserva tu cita</h2>
+      <a class="phone" href="tel:+34674516803">674 51 68 03</a>
+      <div class="cta"><a class="btn btn-primary" href="tel:+34674516803">Llamar ahora</a></div>
+    </div>
+  </div>
+</section>
+<section style="padding:0 0 64px"><div class="wrap"><div style="border:1px solid #e2eaed;border-radius:24px;padding:32px;text-align:center">
+<p style="font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 8px">Propuesta Pragmatic AI</p>
+<h2 style="margin:0 0 10px">Así se vería vuestra web</h2>
+<p style="color:#5a6d76;margin:0 auto 14px;max-width:42em">Web completa con vuestros servicios, ficha de Google optimizada y contacto directo por WhatsApp.</p>
+<div style="font-size:2.2rem;font-weight:800">49 €<small style="font-size:1rem;color:#5a6d76">/mes, IVA incluido · sin permanencia</small></div>
+<p style="color:#5a6d76">Sin coste de diseño ni de alta. Primera mensualidad al contratar, cancelable cuando queráis con 30 días de aviso.</p>
+<a href="mailto:info.pragmaticai@protonmail.com?subject=Quiero%20la%20web%20de%20Garagem%20do%20Pistolas%20Sevilla" style="display:inline-block;padding:13px 22px;border-radius:12px;background:#12242e;color:#fff;text-decoration:none;font-weight:700">Quiero esta web</a>
+</div></div></section></main>
+
+<footer>
+  <div class="wrap">
+    <strong>Garagem do Pistolas Sevilla</strong>
+    <span>Sevilla · Sevilla · <a href="tel:+34674516803">674 51 68 03</a></span>
+    <span>Propuesta de diseño – web de muestra. Los servicios son orientativos. Imagen de archivo de Unsplash (licencia Unsplash); no es de la taller mecánico.</span>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-primary" href="tel:+34674516803">Llamar</a>
+  <a class="btn btn-ghost" href="#ubicacion">Cómo llegar</a>
+</div>
+</body>
+</html>
